@@ -17,6 +17,7 @@ const SelectAsync = ({
   placeholder = 'select',
   value,
   onChange,
+  id,
 }) => {
   const translate = useLanguage();
   const [selectOptions, setOptions] = useState([]);
@@ -74,6 +75,7 @@ const SelectAsync = ({
 
   return (
     <Select
+      id={id}
       loading={fetchIsLoading}
       disabled={fetchIsLoading}
       value={currentValue}

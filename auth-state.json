@@ -1,0 +1,22 @@
+{
+  "cookies": [],
+  "origins": [
+    {
+      "origin": "http://localhost:3000",
+      "localStorage": [
+        {
+          "name": "lang",
+          "value": "{\"sign_in\":\"Sign In\",\"log_in\":\"Log In\",\"or\":\"Or\",\"register_now_\":\"Register Now!\",\"email\":\"Email\",\"password\":\"Password\",\"remember_me\":\"Remember Me\",\"forgot_password\":\"Forgot Password\",\"dashboard\":\"Dashboard\",\"customers\":\"Customers\",\"invoices\":\"Invoices\",\"quote\":\"Quote\",\"payments\":\"Payments\",\"payments_mode\":\"Payments Mode\",\"taxes\":\"Taxes\",\"settings\":\"Settings\",\"about\":\"About\",\"profile_settings\":\"Profile Settings\",\"app_settings\":\"App Settings\",\"logout\":\"Logout\",\"try_entreprise_version\":\"Try Entreprise Version\"}"
+        },
+        {
+          "name": "settings",
+          "value": "{\"quote_settings\":{\"quote_show_product_tax\":false,\"quote_load_default_client\":false,\"quote_status\":[\"draft\",\"pending\",\"sent\",\"negotiation\",\"accepted\",\"declined\",\"cancelled\"],\"quote_pdf_footer\":\"Quote was created on a computer and is valid without the signature and seal\"},\"money_format_settings\":{\"default_currency_code\":\"INR\",\"currency_name\":\"US Dollars\",\"currency_symbol\":\"$\",\"currency_position\":\"before\",\"decimal_sep\":\".\",\"thousand_sep\":\",\",\"cent_precision\":2,\"zero_format\":false},\"invoice_settings\":{\"invoice_show_product_tax\":false,\"invoice_load_default_client\":false,\"invoice_pdf_footer\":\"Invoice was created on a computer and is valid without the signature and seal\",\"invoice_status\":[\"draft\",\"pending\",\"sent\",\"received\",\"refund\",\"cancelled\",\"on hold\"]},\"finance_settings\":{\"last_invoice_number\":1,\"last_quote_number\":5,\"last_offer_number\":0,\"last_payment_number\":0,\"invoice_prefix\":\"inv-\",\"quote_prefix\":\"qot-\",\"offer_prefix\":\"ofr-\",\"payment_prefix\":\"pym-\"},\"company_settings\":{\"company_name\":\"COMPANY Name\",\"company_logo\":\"public/uploads/setting/company-logo.png\",\"company_icon\":\"public/uploads/setting/company-logo.png\",\"company_address\":\"25 , Your Company Address\",\"company_state\":\"New York\",\"company_country\":\"United State\",\"company_email\":\"youremail@example.com\",\"company_phone\":\"+1 345234654\",\"company_website\":\"www.example.com\",\"company_tax_number\":\"91231255234\",\"company_vat_number\":\"91231255234\",\"company_reg_number\":\"00001231421\",\"company_bank_account\":\"iban : 00001231421\"},\"client_settings\":{\"client_type\":[\"people\",\"company\"],\"client_status\":[\"active\",\"new\",\"premium\",\"unactive\"],\"client_source\":[\"self checking\",\"sales lead\",\"recomendation\",\"facebook\",\"instagram\",\"tiktok\",\"youtube\",\"blog\",\"linkedin\",\"newsletter\",\"website\",\"twitter\"],\"client_category\":[\"Corporate\",\"startup\",\"small company\",\"services business\",\"retails\",\"cafe & restaurant\"],\"invoice_default_client_type\":\"company\",\"quote_default_client_type\":\"company\",\"pos_default_client_type\":\"people\",\"pos_default_client\":\"609e0057246f2359b0c4c31f\"},\"app_settings\":{\"idurar_app_date_format\":\"DD/MM/YYYY\",\"idurar_app_language\":\"en_us\",\"idurar_app_country\":null,\"idurar_app_timezone\":null,\"idurar_app_email\":null,\"idurar_app_company_email\":null,\"idurar_app_has_mutli_branch\":false,\"idurar_app_industry\":\"default\",\"idurar_app_early_access\":\"default\"}}"
+        },
+        {
+          "name": "auth",
+          "value": "{\"current\":{\"_id\":\"696761fdc10c1f7b8deed361\",\"name\":\"IDURAR\",\"surname\":\"Admin\",\"role\":\"owner\",\"email\":\"admin@admin.com\",\"token\":\"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY5Njc2MWZkYzEwYzFmN2I4ZGVlZDM2MSIsImlhdCI6MTc3MDM3ODMzOSwiZXhwIjoxODAxOTE0MzM5fQ.JOUj5rSOQeuIG8NNCy2AHLm0xCdCccE3QiZlEJLgloM\",\"maxAge\":365},\"isLoggedIn\":true,\"isLoading\":false,\"isSuccess\":true}"
+        }
+      ]
+    }
+  ]
+}

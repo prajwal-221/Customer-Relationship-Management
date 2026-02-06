@@ -18,6 +18,8 @@ export default function AutoCompleteAsync({
   urlToRedirect = '/',
   value, /// this is for update
   onChange, /// this is for update
+  id,
+  ...props
 }) {
   const translate = useLanguage();
 
@@ -113,6 +115,7 @@ export default function AutoCompleteAsync({
 
   return (
     <Select
+      id={id}
       loading={isLoading}
       showSearch
       allowClear
@@ -129,7 +132,7 @@ export default function AutoCompleteAsync({
       }}
       onChange={handleSelectChange}
       style={{ minWidth: '220px' }}
-      // onSelect={handleOnSelect}
+    // onSelect={handleOnSelect}
     >
       {selectOptions.map((optionField) => (
         <Select.Option

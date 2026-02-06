@@ -1,0 +1,29 @@
+{
+  "name": "customer-relationship-management",
+  "version": "1.0.0",
+  "description": "---",
+  "main": "index.js",
+  "directories": {
+    "doc": "doc"
+  },
+  "scripts": {
+    "test": "playwright test"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/prajwal-221/Customer-Relationship-Management.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/prajwal-221/Customer-Relationship-Management/issues"
+  },
+  "homepage": "https://github.com/prajwal-221/Customer-Relationship-Management#readme",
+  "devDependencies": {
+    "@playwright/test": "^1.58.1",
+    "@types/node": "^25.2.1",
+    "dotenv": "^17.2.4",
+    "typescript": "^5.9.3"
+  }
+}
